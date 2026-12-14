@@ -1,0 +1,8 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+datasets/
+processed/
+seeds_raw/
+seeds/
+dataset/
